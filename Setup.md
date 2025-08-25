@@ -13,7 +13,8 @@
 
 4. Запустить WEB сервер Apace и сконфигурировать сервер и добавить конфигурационную обвязку в виде DNS и т.п., и виртуальный WEB домен, например так:
 
-```<VirtualHost *>
+```
+<VirtualHost *>
      ServerAdmin webmaster@oracle.zerot.local
      DocumentRoot /var/www/oracle/html
      ServerName oracle.zerot.local
